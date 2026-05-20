@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Pariii My Cutie pie 😚 ❤️</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background:linear-gradient(135deg,#ffdde1,#ee9ca7,#ff9a9e,#fecfef);
+    background-size:400% 400%;
+    animation:gradientShift 15s ease infinite;
+    color:white;
+    text-align:center;
+    min-height:100vh;
+    overflow-x:hidden;
+}
+
+@keyframes gradientShift{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+/* =========================
+   COUNTDOWN SCREEN
+========================= */
+
+#countdownScreen{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:linear-gradient(135deg,#ff9a9e,#fecfef);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:999999;
+}
+
+.countdown-box{
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(12px);
+    padding:40px;
+    border-radius:25px;
+    box-shadow:0 8px 30px rgba(0,0,0,0.2);
+    width:90%;
+    max-width:700px;
+}
+
+.countdown-box h1{
+    font-size:3rem;
+    margin-bottom:15px;
+}
+
+.countdown-box p{
+    font-size:1.2rem;
+    margin-bottom:25px;
+}
+
+#countdown{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.time-box{
+    background:rgba(255,255,255,0.2);
+    padding:20px;
+    border-radius:20px;
+    min-width:100px;
+}
+
+.time-box span{
+    display:block;
+    font-size:2rem;
+    font-weight:bold;
+}
+
+.time-box small{
+    font-size:1rem;
+}
+
+/* =========================
+   MAIN WEBSITE
+========================= */
+
+.container{
+    padding:20px;
+    max-width:900px;
+    margin:auto;
+}
+
+.header{
+    margin-top:40px;
+    animation:fadeInUp 2s ease;
+}
+
+h2{
+    font-size:4rem;
+    margin-bottom:10px;
+    text-shadow:2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.subtitle{
+    font-size:1.3rem;
+    margin-bottom:30px;
+}
+
+.nav-buttons{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:12px;
+    margin-bottom:30px;
+}
+
+button{
+    padding:12px 24px;
+    border:none;
+    border-radius:25px;
+    background:rgba(255,255,255,0.9);
+    color:#ff4f87;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+    box-shadow:0 4px 15px rgba(0,0,0,0.2);
+}
+
+button:hover{
+    transform:translateY(-3px);
+    background:white;
+}
+
+button.active{
+    background:white;
+    transform:scale(1.05);
+}
+
+.section{
+    display:none;
+    animation:fadeInUp 1s ease;
+}
+
+.section.active{
+    display:block;
+}
+
+.card{
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(10px);
+    border-radius:25px;
+    padding:30px;
+    margin-top:20px;
+    border:1px solid rgba(255,255,255,0.2);
+    box-shadow:0 8px 32px rgba(0,0,0,0.1);
+}
+
+.letter p{
+    font-size:1.1rem;
+    line-height:1.9;
+    text-align:left;
+    margin-bottom:20px;
+}
+
+#funText{
+    margin-top:25px;
+    font-size:1.3rem;
+    min-height:50px;
+}
+
+@keyframes fadeInUp{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* Floating Hearts */
+
+.heart{
+    position:fixed;
+    bottom:-20px;
+    color:white;
+    font-size:20px;
+    animation:floatUp 6s linear infinite;
+    opacity:0.7;
+    pointer-events:none;
+}
+
+@keyframes floatUp{
+    0%{
+        transform:translateY(0);
+        opacity:0;
+    }
+    20%{
+        opacity:1;
+    }
+    100%{
+        transform:translateY(-120vh);
+        opacity:0;
+    }
+}
+
+@media(max-width:768px){
+
+    h2{
+        font-size:2.7rem;
+    }
+
+    .countdown-box h1{
+        font-size:2rem;
+    }
+
+    .time-box{
+        min-width:80px;
+        padding:15px;
+    }
+
+    .time-box span{
+        font-size:1.5rem;
+    }
+
+    button{
+        width:200px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- =========================
+     COUNTDOWN SCREEN
+========================= -->
+
+<div id="countdownScreen">
+
+    <div class="countdown-box">
+
+        <h1>🎂 Surprise Loading ❤️</h1>
+
+        <p>
+            This special birthday website will unlock on
+            <b>24 May 2026 - 12:00 AM</b>
+        </p>
+
+        <div id="countdown">
+
+            <div class="time-box">
+                <span id="days">0</span>
+                <small>Days</small>
+            </div>
+
+            <div class="time-box">
+                <span id="hours">0</span>
+                <small>Hours</small>
+            </div>
+
+            <div class="time-box">
+                <span id="minutes">0</span>
+                <small>Minutes</small>
+            </div>
+
+            <div class="time-box">
+                <span id="seconds">0</span>
+                <small>Seconds</small>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- =========================
+     MAIN WEBSITE
+========================= -->
+
+<div class="container">
+
+    <div class="header">
+
+        <h2>Happy Birthday Pari ❤️</h2>
+
+        <p class="subtitle">
+            A little surprise made with love only for you 💖
+        </p>
+
+    </div>
+
+    <div class="nav-buttons">
+
+        <button class="active" onclick="showSection('letter', this)">
+            💌 Letter
+        </button>
+
+        <button onclick="showSection('memories', this)">
+            📸 Memories
+        </button>
+
+        <button onclick="showSection('fun', this)">
+            🎉 Fun
+        </button>
+
+    </div>
+
+    <!-- LETTER SECTION -->
+
+    <div id="letter" class="section active">
+
+        <div class="card letter">
+
+            <p>Dear Pari ❤️</p>
+
+            <p>
+                Happy Birthday to the most beautiful person in my life.
+                You are the reason behind my smile,
+                my happiness,
+                and my peace.
+            </p>
+
+            <p>
+                Thank you for always being with me,
+                supporting me,
+                loving me,
+                and making my life beautiful every single day.
+            </p>
+
+            <p>
+                I hope your birthday becomes as amazing
+                and beautiful as you are 💖
+            </p>
+
+            <p>
+                I love you forever ❤️
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- MEMORIES SECTION -->
+
+    <div id="memories" class="section">
+
+        <div class="card">
+
+            <h1>📸 Our Beautiful Memories</h1>
+
+            <br>
+
+            <p>
+                ✨ First Chat <br><br>
+                ✨ First Call <br><br>
+                ✨ First Meet <br><br>
+                ✨ Endless Laughs <br><br>
+                ✨ Forever Together ❤️
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- FUN SECTION -->
+
+    <div id="fun" class="section">
+
+        <div class="card">
+
+            <h1>🎉 Click The Button 🎉</h1>
+
+            <br>
+
+            <button onclick="showLoveMessage()">
+                Click Me ❤️
+            </button>
+
+            <div id="funText"></div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- =========================
+     JAVASCRIPT
+========================= -->
+
+<script>
+
+/* ==========================================
+   COUNTDOWN TIMER
+========================================== */
+
+// 24 MAY 2026 - 12:00 AM
+
+const unlockDate = new Date(2026, 4, 24, 0, 0, 0).getTime();
+
+const timer = setInterval(function(){
+
+    const now = new Date().getTime();
+
+    const distance = unlockDate - now;
+
+    // Time calculations
+
+    const days = Math.floor(
+        distance / (1000 * 60 * 60 * 24)
+    );
+
+    const hours = Math.floor(
+        (distance % (1000 * 60 * 60 * 24))
+        / (1000 * 60 * 60)
+    );
+
+    const minutes = Math.floor(
+        (distance % (1000 * 60 * 60))
+        / (1000 * 60)
+    );
+
+    const seconds = Math.floor(
+        (distance % (1000 * 60))
+        / 1000
+    );
+
+    // Update Countdown
+
+    document.getElementById("days").innerHTML = days;
+    document.getElementById("hours").innerHTML = hours;
+    document.getElementById("minutes").innerHTML = minutes;
+    document.getElementById("seconds").innerHTML = seconds;
+
+    // Unlock Website
+
+    if(distance < 0){
+
+        clearInterval(timer);
+
+        document.getElementById(
+            "countdownScreen"
+        ).style.display = "none";
+    }
+
+},1000);
+
+/* ==========================================
+   SECTION SWITCHING
+========================================== */
+
+function showSection(sectionId, btn){
+
+    const sections =
+        document.querySelectorAll(".section");
+
+    sections.forEach(section=>{
+        section.classList.remove("active");
+    });
+
+    document.getElementById(sectionId)
+        .classList.add("active");
+
+    const buttons =
+        document.querySelectorAll(".nav-buttons button");
+
+    buttons.forEach(button=>{
+        button.classList.remove("active");
+    });
+
+    btn.classList.add("active");
+}
+
+/* ==========================================
+   LOVE MESSAGES
+========================================== */
+
+const messages = [
+
+    "You are my favorite person ❤️",
+    "I love you sooo much 💖",
+    "You make my world beautiful 🌍",
+    "Forever yours ❤️",
+    "Happy Birthday My Love 🎂"
+
+];
+
+function showLoveMessage(){
+
+    const random =
+        messages[Math.floor(Math.random() * messages.length)];
+
+    document.getElementById("funText").innerHTML = random;
+}
+
+/* ==========================================
+   FLOATING HEARTS
+========================================== */
+
+function createHeart(){
+
+    const heart = document.createElement("div");
+
+    heart.classList.add("heart");
+
+    heart.innerHTML = "❤️";
+
+    heart.style.left =
+        Math.random() * 100 + "vw";
+
+    heart.style.fontSize =
+        Math.random() * 20 + 15 + "px";
+
+    document.body.appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },6000);
+}
+
+setInterval(createHeart,500);
+
+</script>
+
+</body>
+</html>
